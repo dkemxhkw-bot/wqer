@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T17:58:57.897Z",
+  "generatedAt": "2026-12-10T21:38:47.646Z",
   "siteUrl": "https://nodes.zhuhai.uk",
   "repository": "zhuhaiuk/free-nodes",
   "google": {
     "hl": "zh-cn",
     "gl": "us",
-    "serpApiConfigured": true
+    "serpApiConfigured": false
   },
   "keywords": [
     "免费节点",
@@ -30,127 +30,127 @@
   "serps": [
     {
       "keyword": "免费节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "免费代理节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "免费节点订阅",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "每小时更新免费节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "Clash 节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "Mihomo 节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "V2Ray 节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "Trojan 节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "Shadowsocks 节点",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "Shadowrocket 共享账号",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "小火箭账号",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "机场推荐",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "免费订阅",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "代理订阅",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "free nodes",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "free proxy nodes",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "free Clash nodes",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     },
     {
       "keyword": "free V2Ray nodes",
-      "status": "error",
-      "reason": "429 Too Many Requests for https://serpapi.com",
+      "status": "skipped",
+      "reason": "SERPAPI_KEY is not configured",
       "organicResults": [],
       "target": null
     }
