@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:03:29.332Z",
+  "generatedAt": "2026-12-21T03:11:18.000Z",
   "siteUrl": "https://nodes.zhuhai.uk",
   "repository": "zhuhaiuk/free-nodes",
   "google": {
@@ -86,49 +86,49 @@
       "fullName": "zhuhaiuk/free-nodes",
       "url": "https://github.com/zhuhaiuk/free-nodes",
       "description": "每小时自动更新的免费节点订阅，支持 Clash、Mihomo、V2Ray、Trojan、Shadowrocket 等客户端测试使用。",
-      "stars": 549,
-      "forks": 43,
+      "stars": 577,
+      "forks": 44,
       "watchers": 3,
       "openIssues": 1,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-14T02:09:42Z",
-      "updatedAt": "2026-12-14T03:41:31Z"
+      "pushedAt": "2026-12-21T02:35:42Z",
+      "updatedAt": "2026-12-21T01:21:28Z"
     },
     {
       "fullName": "snakem982/proxypool",
       "url": "https://github.com/snakem982/proxypool",
       "description": "Free Proxies，Free Nodes，免费节点，白嫖节点，免费vpn，免费v2ray，免费订阅，免费clash，Free VPN，Free v2ray，Free Sub，Free Clash",
-      "stars": 2360,
+      "stars": 2368,
       "forks": 158,
       "watchers": 36,
       "openIssues": 0,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-14T00:15:05Z",
-      "updatedAt": "2026-12-13T17:28:36Z"
+      "pushedAt": "2026-12-21T00:15:05Z",
+      "updatedAt": "2026-12-21T02:26:32Z"
     },
     {
       "fullName": "Pawdroid/Free-servers",
       "url": "https://github.com/Pawdroid/Free-servers",
       "description": "🚀 免费订阅地址，🚀 免费节点，🚀 6小时更新一次，共享节点，节点质量高可用，完全免费。免费clash订阅地址，免费翻墙、免费科学上网、免费梯子、免费ss/v2ray/trojan节点、谷歌商店、翻墙梯子。🚀 Free subscription address, 🚀 Free node, 🚀 Updated every 6 hours, shared node, high-quality node availability, completely free. Free clash subscription address, free ss/v2ray/trojan node.",
-      "stars": 20334,
-      "forks": 1260,
+      "stars": 20476,
+      "forks": 1264,
       "watchers": 302,
       "openIssues": 0,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-14T03:04:07Z",
-      "updatedAt": "2026-12-14T02:41:35Z"
+      "pushedAt": "2026-12-21T03:03:57Z",
+      "updatedAt": "2026-12-21T03:06:29Z"
     },
     {
       "fullName": "shuaidaoya/FreeNodes",
       "url": "https://github.com/shuaidaoya/FreeNodes",
       "description": "因调整需要，项目暂时停更1-2个月，休整完毕后会如期回归，感谢理解与等待。过渡节点订阅已更新至下方链接！！！每4小时自动更新🤖，支持v2ray、clash等各种代理软件，利用SubsCheck-Win-GUI自动从节点池爬取免费节点分享",
-      "stars": 2298,
-      "forks": 351,
+      "stars": 2297,
+      "forks": 349,
       "watchers": 19,
       "openIssues": 4,
       "defaultBranch": "main",
       "pushedAt": "2026-08-16T19:53:07Z",
-      "updatedAt": "2026-12-13T10:25:51Z"
+      "updatedAt": "2026-12-20T01:25:04Z"
     },
     {
       "fullName": "littlebais/free-proxy-nodes",
@@ -146,13 +146,13 @@
       "fullName": "freevpnssr/freevpnssr.github.io",
       "url": "https://github.com/freevpnssr/freevpnssr.github.io",
       "description": "🚀 免费订阅地址，🚀 免费节点，共享节点，节点质量高可用，完全免费。免费ClashXW订阅地址，免费翻墙、免费科学上网、免费梯子、免费ss/v2ray/trojan节点、谷歌商店、翻墙梯子。🚀 Free subscription address, 🚀 Free node, shared node, high-quality node availability, completely free. Free ClashXW subscription address, free ss/v2ray/trojan node.",
-      "stars": 10,
+      "stars": 11,
       "forks": 1,
       "watchers": 0,
       "openIssues": 0,
       "defaultBranch": "main",
-      "pushedAt": "2026-12-11T03:37:26Z",
-      "updatedAt": "2026-11-11T06:29:57Z"
+      "pushedAt": "2026-12-18T05:59:00Z",
+      "updatedAt": "2026-12-17T14:55:28Z"
     }
   ]
 }
